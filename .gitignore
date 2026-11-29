@@ -1,0 +1,6 @@
+*.exe*
+KNOSDownloads/
+run.out.log
+run.err.log
+*.corrupt-*
+.DS_Store
